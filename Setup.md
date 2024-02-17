@@ -17,3 +17,21 @@ Setup:
 ![image](https://github.com/SinadjanRudge/doct/assets/84831377/dc222a1a-c8a2-471d-bded-02964579be66)
 
 0d. Click Apply then OK
+
+1. Check for Gradle Sync Errors
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/24fd5c59-54b6-4beb-8a52-97573be6fbd3)
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/97293bcc-a639-43ff-a41f-5025b7af920b)
+
+1a. Ensure that there's No Try Again being specified
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/3dde3422-db40-4148-b7b7-cdb18b165569)
+
+2. Build the Project
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/33da810f-03bb-4af3-9215-306693d41306)
+
+2a.If issues arise, delete the .gradle folder on the project directory
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/49bc1f11-d0e7-4796-a042-b11892288874)
+
+3. Select Emulator / Physical Device
+![image](https://github.com/SinadjanRudge/doct/assets/84831377/53470946-d041-49f0-a6a3-c2529f7a7f81)
+
+
